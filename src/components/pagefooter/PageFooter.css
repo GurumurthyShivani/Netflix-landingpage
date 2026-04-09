@@ -1,0 +1,49 @@
+.footer{
+    height: 100%;
+    /* border: solid yellow; */
+    h1{
+    font-size: 20px;
+    text-align: center;
+    margin-top: 150px;
+    }
+    h3{
+        color: #fff;
+        font-size: 21px;
+        text-align: left;
+        margin-top: 90px;
+    }
+}
+
+.links{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    height: 250px;
+    li{
+        margin: 15px;
+        font-size: 18px;
+        text-decoration: underline;
+        list-style-type: none;  
+    }
+    a{
+        color: #fff;
+        font-weight:lighter ;
+    }
+}
+.endpage{
+    height: 400px;
+    /* border: solid red; */
+        h4{
+        color: #fff;
+        font-size: 17px;
+        margin-left: 19px;
+        a{
+            text-decoration: underline;
+        }
+    }
+}
+
+
+
+
+
