@@ -64,7 +64,7 @@ export default function PageFooter(){
 
 
           <h3>Netflix India</h3>
-          <h4>This page is protected by Google reCAPTCHA to ensure you're not a bot. <a href="" >Learn more.</a></h4>
+          <h4>This project is a frontend UI clone built for educational purposes and is not affiliated with Netflix.<a href="" >Learn more.</a></h4>
           </div>
 
 
